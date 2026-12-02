@@ -1,0 +1,6 @@
+{
+  "name": "Toclks",
+  "description": "AI-powered social media video publishing workspace for preparing local videos, drafting platform copy, and scheduling releases across YouTube, Instagram, and Facebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

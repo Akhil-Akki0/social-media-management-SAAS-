@@ -1,0 +1,508 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toclks — Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="49233cd502790166===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pastel-purple': '#E6DEFF',
+        'pastel-cyan': '#DDF4FF',
+        'pastel-mint': '#D8F5E8',
+        'pastel-pink': '#FFE6EE',
+        'success': '#127A4E',
+        'on-success': '#FFFFFF',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#432B9F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5B46B8',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006780',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DDF4FF',
+        'light-on-secondary-container': '#004E61',
+        'light-tertiary': '#860043',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFE6EE',
+        'light-on-tertiary-container': '#650031',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6F5FC',
+        'light-on-background': '#171B2A',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D6D9EE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FF',
+        'light-surface-container': '#EBEDFF',
+        'light-surface-container-high': '#E4E7FC',
+        'light-surface-container-highest': '#DEE1F7',
+        'light-on-surface': '#171B2A',
+        'light-surface-variant': '#E6E0F1',
+        'light-on-surface-variant': '#484553',
+        'light-outline': '#797584',
+        'light-outline-variant': '#C9C4D5',
+        'light-inverse-surface': '#2C3040',
+        'light-inverse-on-surface': '#EFF0FF',
+        'light-inverse-primary': '#CABEFF',
+        'light-shadow': '#171B2A',
+        'light-scrim': '#000000',
+        'dark-primary': '#CABEFF',
+        'dark-on-primary': '#31118D',
+        'dark-primary-container': '#5B46B8',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#6CD3F7',
+        'dark-on-secondary': '#003543',
+        'dark-secondary-container': '#004E61',
+        'dark-on-secondary-container': '#DDF4FF',
+        'dark-tertiary': '#FFB1C7',
+        'dark-on-tertiary': '#650031',
+        'dark-tertiary-container': '#8E0048',
+        'dark-on-tertiary-container': '#FFD9E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1321',
+        'dark-on-background': '#DEE1F7',
+        'dark-surface': '#0E1321',
+        'dark-surface-dim': '#0E1321',
+        'dark-surface-bright': '#343949',
+        'dark-surface-container-lowest': '#090E1C',
+        'dark-surface-container-low': '#171B2A',
+        'dark-surface-container': '#1B1F2E',
+        'dark-surface-container-high': '#252939',
+        'dark-surface-container-highest': '#303444',
+        'dark-on-surface': '#DEE1F7',
+        'dark-surface-variant': '#484553',
+        'dark-on-surface-variant': '#C9C4D5',
+        'dark-outline': '#938E9E',
+        'dark-outline-variant': '#484553',
+        'dark-inverse-surface': '#DEE1F7',
+        'dark-inverse-on-surface': '#2C3040',
+        'dark-inverse-primary': '#604BBD',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '28px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased selection:bg-pastel-purple selection:text-light-primary">
+
+  <!-- Soft atmospheric pastel backdrop -->
+  <div class="relative min-h-screen overflow-x-hidden bg-light-background">
+    <div class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+      <div class="absolute -top-24 -left-20 w-[420px] h-[420px] rounded-full bg-pastel-purple/60 blur-3xl"></div>
+      <div class="absolute top-1/4 right-0 w-[380px] h-[380px] rounded-full bg-pastel-cyan/55 blur-3xl"></div>
+      <div class="absolute bottom-0 left-1/3 w-[360px] h-[360px] rounded-full bg-pastel-pink/45 blur-3xl"></div>
+    </div>
+
+    <div class="relative z-10 flex min-h-screen">
+      <!-- Left Sidebar -->
+      <aside id="sidebar" class="hidden lg:flex w-[260px] shrink-0 min-h-screen flex-col justify-between bg-light-surface-container-lowest/75 backdrop-blur-xl border-r border-light-outline-variant/40 px-4 py-6 shadow-[4px_0_24px_-12px_rgba(67,43,159,0.08)]">
+        <div class="flex flex-col gap-8">
+          <!-- Toclks Brand -->
+          <div class="flex items-center gap-3 px-2">
+            <div class="w-10 h-10 rounded-lg bg-light-primary text-light-on-primary flex items-center justify-center shadow-[0_8px_20px_-6px_rgba(67,43,159,0.45),inset_0_1px_0_rgba(255,255,255,0.3)]">
+              <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">play_circle</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-display text-headline-sm text-light-on-surface tracking-tight" data-design-text-token="headline-sm">Toclks</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">AI Video Studio</span>
+            </div>
+          </div>
+
+          <!-- Primary Navigation -->
+          <nav aria-label="Main navigation" class="flex flex-col gap-1.5">
+            <a href="#dashboard" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md bg-pastel-purple/80 text-light-primary shadow-[inset_0_1px_0_rgba(255,255,255,0.7),0_4px_12px_-4px_rgba(67,43,159,0.16)] transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">space_dashboard</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Dashboard</span>
+            </a>
+
+            <a href="#upload" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]">cloud_upload</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Upload Video</span>
+            </a>
+
+            <a href="#ai-studio" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]">auto_awesome</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">AI Studio</span>
+            </a>
+
+            <a href="#library" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]">video_library</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Content Library</span>
+            </a>
+
+            <a href="#scheduler" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]">calendar_month</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Scheduler</span>
+            </a>
+
+            <a href="#analytics" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]">monitoring</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Analytics</span>
+            </a>
+
+            <a href="#accounts" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]">hub</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Connected Accounts</span>
+            </a>
+
+            <a href="#settings" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low/80 hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]">settings</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Settings</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Frontend-Only Status Note -->
+        <div class="rounded-lg bg-light-surface-container-low/80 border border-light-outline-variant/40 p-3.5 flex flex-col gap-1">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Frontend Only</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">
+            Backend &amp; OAuth pending.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Main Column -->
+      <div class="flex-1 flex flex-col min-w-0">
+        <!-- Top Navigation Bar -->
+        <header class="sticky top-0 z-20 bg-light-surface-container-lowest/70 backdrop-blur-xl border-b border-light-outline-variant/35 px-4 sm:px-7 py-3.5">
+          <div class="max-w-[1360px] mx-auto flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <button type="button" id="mobile-menu-btn" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest border border-light-outline-variant/50 text-light-on-surface">
+                <span class="material-symbols-outlined text-[22px]">menu</span>
+              </button>
+              <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Dashboard</h1>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <!-- Search -->
+              <div class="hidden md:block w-64 lg:w-72">
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="relative flex items-center">
+                  <span class="sr-only">Search workspace</span>
+                  <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+                  <input id="workspace-search" type="search" placeholder="Search videos or tags..." class="w-full h-10 pl-10 pr-4 rounded-full bg-light-surface-container-lowest/85 border border-light-outline-variant/50 text-light-on-surface placeholder:text-light-outline font-body text-body-md shadow-[inset_0_2px_4px_rgba(23,27,42,0.03)] focus:outline-none focus:border-light-primary focus:ring-2 focus:ring-pastel-purple">
+                </label>
+              </div>
+
+              <!-- Quick Upload -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="quick-upload-btn" class="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-md bg-light-primary text-light-on-primary shadow-[0_10px_24px_-8px_rgba(67,43,159,0.45),inset_0_1px_0_rgba(255,255,255,0.25)] hover:bg-light-primary-container active:scale-[0.98] transition-transform duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">cloud_upload</span>
+                <span class="font-label text-label-lg hidden sm:inline whitespace-nowrap" data-design-text-token="label-lg">Upload Video</span>
+              </button>
+
+              <!-- Notifications -->
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="notif-btn" aria-label="Notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/85 border border-light-outline-variant/50 text-light-on-surface-variant shadow-[0_6px_16px_-6px_rgba(23,27,42,0.08),inset_0_1px_0_rgba(255,255,255,0.9)] hover:bg-pastel-purple/50 hover:text-light-primary transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-[20px]">notifications</span>
+                <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Unread notifications" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-light-tertiary ring-2 ring-light-surface-container-lowest"></span>
+              </button>
+
+              <!-- User Profile -->
+              <div class="flex items-center gap-2.5 pl-1 shrink-0">
+                <div class="w-9 h-9 rounded-full bg-pastel-purple/80 border border-light-outline-variant/60 flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-[20px]">person</span>
+                </div>
+                <div class="hidden sm:flex flex-col">
+                  <span id="header-profile-name" class="font-title text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">Your Workspace</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant leading-tight" data-design-text-token="body-sm">Profile not set</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 px-4 sm:px-7 py-6">
+          <div class="max-w-[1360px] mx-auto flex flex-col gap-7">
+
+            <!-- Welcome Section -->
+            <section aria-label="Welcome" class="rounded-xl bg-light-surface-container-lowest/80 backdrop-blur-xl border border-light-outline-variant/45 p-6 sm:p-7 shadow-[0_14px_36px_-14px_rgba(67,43,159,0.14),inset_0_1px_0_rgba(255,255,255,0.95)] flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div class="flex flex-col gap-2 max-w-2xl">
+                <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-pastel-purple/80 text-light-primary">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">auto_awesome</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Multi-Platform Publishing</span>
+                </div>
+                <h2 id="welcome-heading" class="font-display text-display-lg-mobile sm:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                  Welcome to Toclks
+                </h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Select a local video to preview and prepare metadata for YouTube, Instagram, and Facebook. AI generation and publishing will activate once backend services are connected.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 shrink-0">
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="hero-upload-btn" class="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-md bg-light-primary text-light-on-primary shadow-[0_12px_28px_-8px_rgba(67,43,159,0.48),inset_0_1px_0_rgba(255,255,255,0.28)] hover:bg-light-primary-container active:scale-[0.98] transition-transform duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">cloud_upload</span>
+                  <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Upload Video</span>
+                </button>
+                <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 h-10 px-5 rounded-md bg-light-surface-container-lowest/90 border border-light-outline-variant/60 text-light-on-surface shadow-[0_6px_16px_-6px_rgba(23,27,42,0.08),inset_0_1px_0_rgba(255,255,255,0.9)] hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">auto_awesome</span>
+                  <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Open AI Studio</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- Statistics Cards -->
+            <section aria-label="Workspace statistics" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5 items-stretch">
+              <!-- Total Videos -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/40 p-5 shadow-[0_12px_32px_-12px_rgba(67,43,159,0.12),inset_0_1px_0_rgba(255,255,255,0.9)] flex flex-col justify-between gap-3">
+                <header class="flex items-center justify-between gap-2">
+                  <span class="font-title text-title-md text-light-on-surface-variant whitespace-nowrap" data-design-text-token="title-md">Total Videos</span>
+                  <div class="w-9 h-9 rounded-md bg-pastel-purple text-light-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[18px]">video_library</span>
+                  </div>
+                </header>
+                <div class="flex items-baseline justify-between gap-2">
+                  <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">0</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant bg-light-surface-container-low px-2.5 py-0.5 rounded-full" data-design-text-token="label-sm">No uploads yet</span>
+                </div>
+              </article>
+
+              <!-- Published Videos -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/40 p-5 shadow-[0_12px_32px_-12px_rgba(67,43,159,0.12),inset_0_1px_0_rgba(255,255,255,0.9)] flex flex-col justify-between gap-3">
+                <header class="flex items-center justify-between gap-2">
+                  <span class="font-title text-title-md text-light-on-surface-variant whitespace-nowrap" data-design-text-token="title-md">Published Videos</span>
+                  <div class="w-9 h-9 rounded-md bg-pastel-mint text-success flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[18px]">check_circle</span>
+                  </div>
+                </header>
+                <div class="flex items-baseline justify-between gap-2">
+                  <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">0</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant bg-light-surface-container-low px-2.5 py-0.5 rounded-full" data-design-text-token="label-sm">Backend pending</span>
+                </div>
+              </article>
+
+              <!-- Scheduled Videos -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/40 p-5 shadow-[0_12px_32px_-12px_rgba(67,43,159,0.12),inset_0_1px_0_rgba(255,255,255,0.9)] flex flex-col justify-between gap-3">
+                <header class="flex items-center justify-between gap-2">
+                  <span class="font-title text-title-md text-light-on-surface-variant whitespace-nowrap" data-design-text-token="title-md">Scheduled Videos</span>
+                  <div class="w-9 h-9 rounded-md bg-pastel-cyan text-light-secondary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[18px]">schedule</span>
+                  </div>
+                </header>
+                <div class="flex items-baseline justify-between gap-2">
+                  <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">0</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant bg-light-surface-container-low px-2.5 py-0.5 rounded-full" data-design-text-token="label-sm">None queued</span>
+                </div>
+              </article>
+
+              <!-- Connected Platforms -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/40 p-5 shadow-[0_12px_32px_-12px_rgba(67,43,159,0.12),inset_0_1px_0_rgba(255,255,255,0.9)] flex flex-col justify-between gap-3">
+                <header class="flex items-center justify-between gap-2">
+                  <span class="font-title text-title-md text-light-on-surface-variant whitespace-nowrap" data-design-text-token="title-md">Connected Platforms</span>
+                  <div class="w-9 h-9 rounded-md bg-pastel-pink text-light-tertiary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[18px]">hub</span>
+                  </div>
+                </header>
+                <div class="flex items-baseline justify-between gap-2">
+                  <span id="connected-count" class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">0 / 3</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant bg-light-surface-container-low px-2.5 py-0.5 rounded-full" data-design-text-token="label-sm">OAuth pending</span>
+                </div>
+              </article>
+            </section>
+
+            <!-- Main Content Split: Recent Uploads + Right Rail -->
+            <div class="grid grid-cols-1 xl:grid-cols-3 gap-6 items-start">
+
+              <!-- Recent Uploads (2 columns) -->
+              <section aria-label="Recent uploads" class="xl:col-span-2 rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/40 p-6 shadow-[0_12px_32px_-12px_rgba(67,43,159,0.12),inset_0_1px_0_rgba(255,255,255,0.9)] flex flex-col gap-5">
+                <header class="flex items-center justify-between gap-4">
+                  <div class="flex flex-col gap-0.5">
+                    <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Recent Uploads</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Your locally selected videos and publishing status</p>
+                  </div>
+                  <a href="#library" class="font-label text-label-md text-light-primary hover:underline shrink-0 whitespace-nowrap" data-design-text-token="label-md">Content Library</a>
+                </header>
+
+                <!-- Empty State: No videos uploaded yet -->
+                <div class="rounded-lg bg-light-surface-container-low/65 border border-dashed border-light-outline-variant/70 px-6 py-12 flex flex-col items-center text-center gap-3">
+                  <div class="w-12 h-12 rounded-full bg-pastel-purple/80 text-light-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-[24px]">video_file</span>
+                  </div>
+                  <div class="flex flex-col gap-1 max-w-md">
+                    <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">No videos uploaded yet.</h4>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Select a video file from your device to preview it and prepare titles, descriptions, and hashtags.
+                    </p>
+                  </div>
+                  <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="mt-1 inline-flex items-center justify-center gap-2 h-10 px-5 rounded-md bg-light-surface-container-lowest/90 border border-light-outline-variant/60 text-light-primary shadow-[0_6px_16px_-6px_rgba(23,27,42,0.08)] hover:bg-pastel-purple/40 transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">cloud_upload</span>
+                    <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Select Video File</span>
+                  </button>
+                </div>
+              </section>
+
+              <!-- Right Column: Connected Platforms + Upcoming Posts -->
+              <div class="xl:col-span-1 flex flex-col gap-6">
+
+                <!-- Connected Social Media Accounts -->
+                <section aria-label="Connected social media accounts" class="rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/40 p-6 shadow-[0_12px_32px_-12px_rgba(67,43,159,0.12),inset_0_1px_0_rgba(255,255,255,0.9)] flex flex-col gap-4">
+                  <header class="flex items-center justify-between gap-2">
+                    <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Platforms</h3>
+                    <a href="#accounts" class="font-label text-label-md text-light-primary hover:underline shrink-0" data-design-text-token="label-md">Manage</a>
+                  </header>
+
+                  <div class="rounded-lg bg-light-surface-container-low/65 border border-dashed border-light-outline-variant/70 p-4 flex flex-col items-center text-center gap-2">
+                    <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">No social media accounts connected.</span>
+                    <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                      YouTube, Instagram, and Facebook OAuth connections will be enabled in the backend phase.
+                    </p>
+                  </div>
+
+                  <div class="flex flex-col gap-2.5">
+                    <div class="rounded-lg bg-light-surface-container-low/60 border border-light-outline-variant/40 px-3.5 py-2.5 flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-2.5">
+                        <span class="material-symbols-outlined text-[18px] text-light-tertiary">smart_display</span>
+                        <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">YouTube</span>
+                      </div>
+                      <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Disconnected</span>
+                    </div>
+
+                    <div class="rounded-lg bg-light-surface-container-low/60 border border-light-outline-variant/40 px-3.5 py-2.5 flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-2.5">
+                        <span class="material-symbols-outlined text-[18px] text-light-primary">photo_camera</span>
+                        <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Instagram</span>
+                      </div>
+                      <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Disconnected</span>
+                    </div>
+
+                    <div class="rounded-lg bg-light-surface-container-low/60 border border-light-outline-variant/40 px-3.5 py-2.5 flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-2.5">
+                        <span class="material-symbols-outlined text-[18px] text-light-secondary">public</span>
+                        <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Facebook</span>
+                      </div>
+                      <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Disconnected</span>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- Upcoming Posts -->
+                <section aria-label="Upcoming posts" class="rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/40 p-6 shadow-[0_12px_32px_-12px_rgba(67,43,159,0.12),inset_0_1px_0_rgba(255,255,255,0.9)] flex flex-col gap-4">
+                  <header class="flex items-center justify-between gap-2">
+                    <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Upcoming Posts</h3>
+                    <a href="#scheduler" class="font-label text-label-md text-light-primary hover:underline shrink-0" data-design-text-token="label-md">Scheduler</a>
+                  </header>
+
+                  <div class="rounded-lg bg-light-surface-container-low/65 border border-dashed border-light-outline-variant/70 p-5 flex flex-col items-center text-center gap-2">
+                    <div class="w-10 h-10 rounded-full bg-pastel-cyan/80 text-light-secondary flex items-center justify-center">
+                      <span class="material-symbols-outlined text-[20px]">calendar_month</span>
+                    </div>
+                    <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">No scheduled posts yet.</span>
+                    <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                      Posts you schedule will appear here once a video is prepared and queued.
+                    </p>
+                  </div>
+                </section>
+              </div>
+            </div>
+
+          </div>
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <!-- Optional local profile name check (no fake fallback data) -->
+  <script>
+    (function () {
+      try {
+        var savedName = window.localStorage.getItem('toclks_profile_name');
+        if (savedName && savedName.trim()) {
+          var headerName = document.getElementById('header-profile-name');
+          var welcomeHeading = document.getElementById('welcome-heading');
+          if (headerName) headerName.textContent = savedName.trim();
+          if (welcomeHeading) welcomeHeading.textContent = 'Welcome, ' + savedName.trim();
+        }
+      } catch (e) {
+        // Ignore storage access errors in sandboxed frames
+      }
+    })();
+  </script>
+
+
+</body></html>

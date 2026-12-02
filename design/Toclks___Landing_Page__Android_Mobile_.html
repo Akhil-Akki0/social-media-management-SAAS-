@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toclks — Landing Page (Android Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="49233cd502790166===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pastel-purple': '#E6DEFF',
+        'pastel-cyan': '#DDF4FF',
+        'pastel-mint': '#D8F5E8',
+        'pastel-pink': '#FFE6EE',
+        'success': '#127A4E',
+        'on-success': '#FFFFFF',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#432B9F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5B46B8',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006780',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DDF4FF',
+        'light-on-secondary-container': '#004E61',
+        'light-tertiary': '#860043',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFE6EE',
+        'light-on-tertiary-container': '#650031',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6F5FC',
+        'light-on-background': '#171B2A',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D6D9EE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FF',
+        'light-surface-container': '#EBEDFF',
+        'light-surface-container-high': '#E4E7FC',
+        'light-surface-container-highest': '#DEE1F7',
+        'light-on-surface': '#171B2A',
+        'light-surface-variant': '#E6E0F1',
+        'light-on-surface-variant': '#484553',
+        'light-outline': '#797584',
+        'light-outline-variant': '#C9C4D5',
+        'light-inverse-surface': '#2C3040',
+        'light-inverse-on-surface': '#EFF0FF',
+        'light-inverse-primary': '#CABEFF',
+        'light-shadow': '#171B2A',
+        'light-scrim': '#000000',
+        'dark-primary': '#CABEFF',
+        'dark-on-primary': '#31118D',
+        'dark-primary-container': '#5B46B8',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#6CD3F7',
+        'dark-on-secondary': '#003543',
+        'dark-secondary-container': '#004E61',
+        'dark-on-secondary-container': '#DDF4FF',
+        'dark-tertiary': '#FFB1C7',
+        'dark-on-tertiary': '#650031',
+        'dark-tertiary-container': '#8E0048',
+        'dark-on-tertiary-container': '#FFD9E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1321',
+        'dark-on-background': '#DEE1F7',
+        'dark-surface': '#0E1321',
+        'dark-surface-dim': '#0E1321',
+        'dark-surface-bright': '#343949',
+        'dark-surface-container-lowest': '#090E1C',
+        'dark-surface-container-low': '#171B2A',
+        'dark-surface-container': '#1B1F2E',
+        'dark-surface-container-high': '#252939',
+        'dark-surface-container-highest': '#303444',
+        'dark-on-surface': '#DEE1F7',
+        'dark-surface-variant': '#484553',
+        'dark-on-surface-variant': '#C9C4D5',
+        'dark-outline': '#938E9E',
+        'dark-outline-variant': '#484553',
+        'dark-inverse-surface': '#DEE1F7',
+        'dark-inverse-on-surface': '#2C3040',
+        'dark-inverse-primary': '#604BBD',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '28px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased selection:bg-pastel-purple selection:text-light-primary">
+
+  <div class="relative min-h-screen overflow-x-hidden bg-light-background flex flex-col">
+    <!-- Soft atmospheric pastel backdrop -->
+    <div class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+      <div class="absolute -top-20 -left-16 w-[280px] h-[280px] rounded-full bg-pastel-purple/60 blur-3xl"></div>
+      <div class="absolute top-1/3 -right-16 w-[260px] h-[260px] rounded-full bg-pastel-cyan/55 blur-3xl"></div>
+      <div class="absolute bottom-0 left-1/4 w-[240px] h-[240px] rounded-full bg-pastel-pink/45 blur-3xl"></div>
+    </div>
+
+    <!-- Compact Mobile Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest/80 backdrop-blur-xl border-b border-light-outline-variant/35 px-4 py-3">
+      <div class="flex items-center justify-between gap-3">
+        <a href="#top" class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-lg bg-light-primary text-light-on-primary flex items-center justify-center shadow-[0_6px_16px_-6px_rgba(67,43,159,0.45)]">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">play_circle</span>
+          </div>
+          <span class="font-display text-title-lg text-light-on-surface" data-design-text-token="title-lg">Toclks</span>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <a href="#login" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center h-11 px-4 rounded-md bg-light-surface-container-lowest/90 border border-light-outline-variant/60 text-light-on-surface">
+            <span class="font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">Login</span>
+          </a>
+          <a href="#signup" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center h-11 px-4 rounded-md bg-light-primary text-light-on-primary shadow-[0_8px_20px_-6px_rgba(67,43,159,0.45)]">
+            <span class="font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">Sign Up</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Mobile Content -->
+    <main id="top" class="relative z-10 flex-1 px-4 py-6 flex flex-col gap-8">
+
+      <!-- Hero -->
+      <section aria-label="Product introduction" class="rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-xl border border-light-outline-variant/45 p-6 shadow-[0_16px_36px_-14px_rgba(67,43,159,0.14)] flex flex-col items-center text-center gap-4">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pastel-purple/80 text-light-primary">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">devices</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Windows &amp; Android PWA</span>
+        </div>
+
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+          Upload once. Publish everywhere.
+        </h1>
+
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          One shared workspace for preparing videos, drafting AI copy, and scheduling posts across YouTube, Instagram, and Facebook.
+        </p>
+
+        <div class="w-full flex flex-col gap-3 pt-1">
+          <a href="#signup" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center h-11 px-5 rounded-md bg-light-primary text-light-on-primary shadow-[0_10px_24px_-8px_rgba(67,43,159,0.45)]">
+            <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Create Free Account</span>
+          </a>
+          <a href="#login" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center h-11 px-5 rounded-md bg-light-surface-container-lowest/90 border border-light-outline-variant/60 text-light-on-surface">
+            <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Login to Workspace</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Benefits -->
+      <section aria-label="Features" class="flex flex-col gap-3.5">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Core capabilities</h2>
+
+        <article class="rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/40 p-5 flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-md bg-pastel-purple text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">cloud_upload</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Single-Upload Workflow</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Select local videos on Windows or Android and configure metadata once.</p>
+          </div>
+        </article>
+
+        <article class="rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/40 p-5 flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-md bg-pastel-pink text-light-tertiary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">auto_awesome</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">AI Studio Drafting</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Prepare platform-specific titles, descriptions, and hashtags.</p>
+          </div>
+        </article>
+
+        <article class="rounded-xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/40 p-5 flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-md bg-pastel-cyan text-light-secondary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">calendar_month</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Visual Scheduler</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Plan releases across YouTube, Instagram, and Facebook.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Supported Platforms -->
+      <section aria-label="Supported platforms" class="flex flex-col gap-3">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Supported platforms</h2>
+        <div class="grid grid-cols-3 gap-2.5">
+          <div class="rounded-lg bg-light-surface-container-lowest/85 border border-light-outline-variant/40 p-3 flex flex-col items-center text-center gap-1.5">
+            <span class="material-symbols-outlined text-[22px] text-light-tertiary">smart_display</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">YouTube</span>
+          </div>
+          <div class="rounded-lg bg-light-surface-container-lowest/85 border border-light-outline-variant/40 p-3 flex flex-col items-center text-center gap-1.5">
+            <span class="material-symbols-outlined text-[22px] text-light-primary">photo_camera</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Instagram</span>
+          </div>
+          <div class="rounded-lg bg-light-surface-container-lowest/85 border border-light-outline-variant/40 p-3 flex flex-col items-center text-center gap-1.5">
+            <span class="material-symbols-outlined text-[22px] text-light-secondary">public</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Facebook</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 border-t border-light-outline-variant/40 bg-light-surface-container-lowest/75 px-4 py-5 text-center">
+      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+        Toclks • Shared Web &amp; PWA Frontend
+      </p>
+    </footer>
+  </div>
+
+
+
+</body></html>
