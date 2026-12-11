@@ -542,5 +542,4 @@ async function startServer() {
     console.log(`Toclks server running on http://0.0.0.0:${PORT}`);
   });
 }
-
 startServer();
